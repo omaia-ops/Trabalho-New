@@ -1,0 +1,329 @@
+:root {
+    /* Cores do Tema ZYNK */
+    --cor-primaria: #003366;
+    /* Azul Marinho Escuro (Header, Títulos, Footer) */
+    --cor-secundaria: #007BFF;
+    /* Azul Vibrante (Links, Borda do Header, Status Em Atendimento) */
+    --cor-destaque: #28A745;
+    /* Verde (Ação positiva, Botão Registrar, Status Fechado) */
+    --cor-texto-claro: #FFFFFF;
+    --cor-texto-secundario: #CCCCCC;
+    --cor-fundo-claro: #F8F9FA;
+    /* Fundo do corpo da página (cinza claro) */
+    --fonte-padrao: 'Arial', sans-serif;
+}
+
+/* ----------------------------------------------------- */
+/* NOVO: Configuração para FOOTER FIXO NO FUNDO DA TELA */
+/* ----------------------------------------------------- */
+html,
+body {
+    height: 100%;
+}
+
+body {
+    font-family: var(--fonte-padrao);
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo-claro);
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    /* Organiza o layout em coluna: Header, Conteúdo, Footer */
+}
+
+/* Garante que o conteúdo principal ocupe o espaço restante */
+.container {
+    flex: 1 0 auto;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ----------------------------------------------------- */
+
+h1 {
+    color: var(--cor-primaria);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+
+/* --- Estilos do HEADER ZYNK (Padronizado) --- */
+.header-zynk {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid var(--cor-secundaria);
+    /* Garante que o header seja branco no topo e tenha o banner azul marinho */
+    /* Este estilo aqui é para o header principal */
+}
+
+.top-bar-white {
+    background-color: #FFFFFF;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar-white .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--cor-primaria);
+    /* Logo em azul marinho no fundo branco */
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-registrar,
+.btn-login {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--cor-texto-claro);
+    transition: opacity 0.2s;
+}
+
+.btn-registrar {
+    background-color: var(--cor-destaque);
+}
+
+.btn-login {
+    background-color: var(--cor-secundaria);
+}
+
+.btn-registrar:hover,
+.btn-login:hover {
+    opacity: 0.9;
+}
+
+
+/* Estilos de Formulário e Cartões */
+.form-ticket,
+.lista-tickets {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 51, 102, 0.1);
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--cor-primaria);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #CCC;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.btn-submit {
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto-claro);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #1e7e34;
+}
+
+/* Estilos da Lista de Tickets e Detalhes */
+.lista-tickets h2 {
+    color: var(--cor-primaria);
+    border-bottom: 2px solid #EEE;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.ticket-item {
+    background-color: var(--cor-fundo-claro);
+    border: 1px solid #DDD;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    text-align: left;
+}
+
+.ticket-item strong {
+    color: var(--cor-primaria);
+}
+
+.detalhes-ticket {
+    padding: 20px;
+    border: 1px solid #DDD;
+    border-radius: 6px;
+    background-color: #FFF;
+}
+
+/* Cores de Status */
+.status-aberto {
+    color: red;
+    font-weight: bold;
+}
+
+.status-atendimento {
+    color: var(--cor-secundaria);
+    font-weight: bold;
+}
+
+.status-fechado {
+    color: var(--cor-destaque);
+    font-weight: bold;
+}
+
+blockquote {
+    border-left: 5px solid var(--cor-secundaria);
+    padding-left: 15px;
+    margin: 10px 0;
+    background-color: #F0F8FF;
+}
+
+
+/* --- Estilos do FOOTER ZYNK --- */
+.footer-zynk {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-secundario);
+    padding: 40px 40px 20px;
+    flex-shrink: 0;
+    /* Garante que o footer não encolha */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    gap: 30px;
+    text-align: left;
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-col h4 {
+    color: var(--cor-texto-claro);
+    font-size: 1.1em;
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--cor-secundaria);
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a,
+.footer-col p {
+    color: var(--cor-texto-secundario);
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+    font-size: 0.8em;
+}
+
+a {
+    text-decoration: none;
+    color: #003366;
+    transition: color 0.3s, opacity 0.3s;
+}
+
+a:hover {
+    color: #007bff;
+    opacity: 0.9;
+}
+
+/* ==================== NAVBAR SUPERIOR (Header Principal) ==================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 10px 4%;
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #003366;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+    border-color: #007bff;
+}
+
+/* Campo de busca (Oculto ou simplificado para manter o foco) */
+.search-container {
+    max-width: 250px;
+    margin: 0 40px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.nav-icons i {
+    font-size: 20px;
+    color: #003366;
+    cursor: pointer;
+}

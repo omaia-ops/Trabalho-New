@@ -1,0 +1,233 @@
+:root {
+    /* Cores do Tema ZYNK */
+    --cor-primaria: #003366; /* Azul Marinho Escuro */
+    --cor-secundaria: #007BFF; /* Azul Vibrante (Links, Destaque) */
+    --cor-destaque: #28A745; /* Verde (Ação positiva) */
+    --cor-texto-claro: #FFFFFF;
+    --cor-texto-secundario: #CCCCCC;
+    --cor-fundo-claro: #F8F9FA; /* Fundo do corpo da página (opcional) */
+    --fonte-padrao: 'Arial', sans-serif;
+}
+
+body {
+    font-family: var(--fonte-padrao);
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-fundo-claro);
+    color: #333;
+}
+
+/* --- Estilos da Seção Principal --- */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: var(--cor-primaria);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+
+/* Estilos de Formulário */
+.form-ticket, .lista-tickets {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 51, 102, 0.1); /* Sombra leve com a cor primária */
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--cor-primaria);
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #CCC;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que padding e borda não aumentem o tamanho total */
+}
+
+.btn-submit {
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto-claro);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #1e7e34; /* Um tom mais escuro */
+}
+
+/* Estilos da Lista de Tickets */
+.lista-tickets h2 {
+    color: var(--cor-primaria);
+    border-bottom: 2px solid #EEE;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.ticket-item {
+    background-color: var(--cor-fundo-claro);
+    border: 1px solid #DDD;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    text-align: left;
+}
+
+.ticket-item strong {
+    color: var(--cor-primaria);
+}
+
+.status-aberto { color: red; font-weight: bold; }
+.status-atendimento { color: var(--cor-secundaria); font-weight: bold; }
+.status-fechado { color: var(--cor-destaque); font-weight: bold; }
+
+
+/* --- Estilos do Footer (Baseado na imagem) --- */
+.footer-zynk {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-secundario);
+    padding: 40px 40px 20px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    gap: 30px;
+    text-align: left;
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-col h4 {
+    color: var(--cor-texto-claro);
+    font-size: 1.1em;
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--cor-secundaria);
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a, .footer-col p {
+    color: var(--cor-texto-secundario);
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+    font-size: 0.8em;
+}
+
+/* --- Estilos do Novo Header (Navbar Branca) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 10px 4%; /* 4% de padding lateral */
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+    position: sticky; /* Fixa no topo ao rolar */
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo ZYNK */
+.navbar .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--cor-primaria); /* Usa o azul #003366 */
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+/* Links de Navegação */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333; /* Cor do texto dos links */
+    text-decoration: none;
+    padding: 10px 0;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.nav-links a:hover {
+    border-color: var(--cor-secundaria); /* Usa o azul #007bff */
+}
+
+/* Ícones (Font Awesome) dentro dos links */
+.nav-links i {
+    margin-right: 6px;
+    color: var(--cor-primaria);
+}
+
+/* Campo de busca */
+.search-container {
+    max-width: 250px;
+    margin: 0 40px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* Ícones da direita (Conta) */
+.nav-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-icons a {
+    text-decoration: none;
+}
+
+.nav-icons i {
+    font-size: 20px;
+    color: var(--cor-primaria); /* Usa o azul #003366 */
+    cursor: pointer;
+}
